@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>wavify</title>
+  <path fill="#2721a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
+  <path fill="#3b55d8" d="M3 27 22 4h36l19 23-37-12Z"/>
+  <path fill="#30187b" d="M9 60 3 27l15 28 22 23Z"/>
+  <path fill="#2934d1" d="m71 60 6-33-15 28-22 23Z"/>
+  <path d="M21 36v8 M29 29v22 M37 21v38 M45 33v14 M53 27v26 M61 38v4" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
